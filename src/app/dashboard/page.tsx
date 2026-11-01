@@ -1,0 +1,3 @@
+import Link from 'next/link';
+
+export default function DashboardPage() { return <section><div className="dashboard-head"><div><div className="eyebrow">Your SWAPSHELF</div><h1 className="page-title">A fresh page starts here.</h1></div><Link className="button" href="/dashboard/add-book">Add a book</Link></div><div className="panel empty-state"><h2>Your library is ready for its first story.</h2><p className="muted">Add a real book you own to get started. Your listing will appear in discovery once submitted.</p><Link className="button" href="/dashboard/add-book">Add your first book</Link></div></section>; }

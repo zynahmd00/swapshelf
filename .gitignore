@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+.next/
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+.DS_Store
+*.tsbuildinfo
+
+supabase/.temp/
+
+supabase/.branches/

@@ -1,0 +1,3 @@
+import Link from 'next/link';
+
+export default function SignInPage() { return <main className="container page-wrap"><section className="auth-card"><h1>Welcome back</h1><p className="muted">Sign in to continue your reading journey.</p><form className="form" action="/auth/sign-in" method="post"><label>Email address<input name="email" type="email" autoComplete="email" required /></label><label>Password<input name="password" type="password" autoComplete="current-password" required /></label><button className="button" type="submit">Sign in</button></form><p className="muted">New to SWAPSHELF? <Link href="/sign-up">Create an account</Link></p></section></main>; }

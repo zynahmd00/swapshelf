@@ -1,0 +1,1 @@
+export default function AddBookPage() { return <section><div className="eyebrow">Share a story</div><h1 className="page-title">Add a book</h1><div className="panel"><p className="muted">Book listing creation will be available in the catalogue and listing milestone. Add only a book you own and photograph the physical copy.</p></div></section>; }

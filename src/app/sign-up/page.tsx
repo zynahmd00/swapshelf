@@ -1,0 +1,3 @@
+import Link from 'next/link';
+
+export default function SignUpPage() { return <main className="container page-wrap"><section className="auth-card"><h1>Join the community</h1><p className="muted">Make room for another story.</p><form className="form" action="/auth/sign-up" method="post"><label>Your name<input name="name" autoComplete="name" required /></label><label>Email address<input name="email" type="email" autoComplete="email" required /></label><label>Password<input name="password" type="password" autoComplete="new-password" minLength={8} required /></label><button className="button" type="submit">Create account</button></form><p className="muted">Already a member? <Link href="/sign-in">Sign in</Link></p></section></main>; }

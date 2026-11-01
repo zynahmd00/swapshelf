@@ -1,0 +1,1 @@
+export default function LibraryPage() { return <section><div className="eyebrow">Your collection</div><h1 className="page-title">My library</h1><div className="panel empty-state"><h2>Your library is empty for now.</h2><p className="muted">Books you list will be collected here.</p></div></section>; }
